@@ -1,11 +1,13 @@
 # Squadpage
 
-[Anaylse]() <br>
+🧩 [Opdracht]()
 
-[Ontwerpen]() <br> 
+🔍 [Anaylse]() 
 
-[bouwen]() <br>
+📝 [Ontwerpen]() 
 
-[Integreren]() <br>
+🔨 [bouwen]() 
 
-[Testen]() <br>
+🌐 [Integreren]() 
+
+💻 [Testen]() 
