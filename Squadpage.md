@@ -1,18 +1,14 @@
-# Squadpage
-## Opdracht
-### Briefing
+# Opdracht
+## Briefing
 Elke frontender bij FDND staat in een database die te bereiken is via de API op [whois.fdnd.nl](https://whois.fdnd.nl/). In een team ga je met deze data een squad page ontwerpen en maken zodat je met elkaar in contact kan blijven. 
 
-### Doel van deze opdracht
+## Doel van deze opdracht
 Je leert samen met je team een overzichtpagina te ontwerpen en bouwen op basis van een bestaande API. 
 
-### Werkwijze
+## Werkwijze
 Met je team bedenk en schets je verschillende ideeeën voor een squad page. Met de squad page wil je op een (interactieve) manier mede-studenten kunnen opzoeken, gegevens bekijken, een student pingen, een vraag kunnen stellen, of iets anders. Vervolgens werken alle teamleden een ander idee uit met Node en JSON. Jouw team kiest daarna het beste, mooiste of meest originele ontwerp en deze presenteren jullie aan de squad.
 
-## Analyse
-Tijdens het analyseren ging ik samen met mijn groep brainstormen en ideeën voor de squadpagina te bedenken en alles op een papier noteren. Wij zijn tot verschillende ideeën gekomen, zien hieronder: 
 
-<img src="https://user-images.githubusercontent.com/112857932/220324298-16bd3d47-a403-4e24-a440-0635635579ea.jpg" width="30%">
 
 ## Ontwerpen
 Ik probeerde 6 verschillende ontwerpen te schetsen, daarna heb ik het beste idee van de 6 ontwerpen gekozen om het te implementeren. <br>
