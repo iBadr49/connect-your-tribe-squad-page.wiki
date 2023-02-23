@@ -25,6 +25,13 @@ Ik probeerde 6 verschillende ontwerpen te schetsen, daarna heb ik het beste idee
 
 <img src="https://user-images.githubusercontent.com/112857932/220351885-214592d8-08a1-4407-b844-11600f881796.jpg" width="40%">
 
+Hierboven zie mijn schets die ik gekozen heb, daarna was ik gelijk begonnen met coderen, tijdens mijn coderen had ik wat moeite met een filter button te maken op woonplaatsen, dus ik heb gewoon met een andere idee gekomen en nieuwe schets gemaakt. Zie hieronder: <br>
+
 ## Bouwen
+Eerst wat ik deed is de justus code-voorbeeld (files) gekopieerd naar mijn leertaak en dan gelijk aan de slag met squadpage te bouwen. 
+
 ## Integreren
+Ik heb gebruik gemaakt van **cyclic.sh** als hostingpartij. mijn link is online te vinden.
+
 ## Testen
+Mijn eerste versie was door mijn squad getest, mijn squad heeft ook issue voor mij ingeschoten die kan je op mijn **repo** vinden.
