@@ -1,13 +1,13 @@
-# Squadpage
+# Development lifecycle
 
-🧩 [Opdracht]()
+🧩 [Opdracht](https://github.com/iBadr49/connect-your-tribe-squad-page/wiki/1.-Opdracht)
 
-🔍 [Anaylse]() 
+🔍 [Anaylse](https://github.com/iBadr49/connect-your-tribe-squad-page/wiki/2.-Analyse) 
 
-📝 [Ontwerpen]() 
+📝 [Ontwerpen](https://github.com/iBadr49/connect-your-tribe-squad-page/wiki/3.-Ontwerpen) 
 
-🔨 [Bouwen]() 
+🔨 [Bouwen](https://github.com/iBadr49/connect-your-tribe-squad-page/wiki/4.-Bouwen) 
 
-🌐 [Integreren]() 
+🌐 [Integreren](https://github.com/iBadr49/connect-your-tribe-squad-page/wiki/5.-Integreren) 
 
-💻 [Testen]() 
+💻 [Testen](https://github.com/iBadr49/connect-your-tribe-squad-page/wiki/6.-Testen) 
