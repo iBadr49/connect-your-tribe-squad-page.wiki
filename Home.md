@@ -6,7 +6,7 @@
 
 📝 [Ontwerpen]() 
 
-🔨 [bouwen]() 
+🔨 [Bouwen]() 
 
 🌐 [Integreren]() 
 
