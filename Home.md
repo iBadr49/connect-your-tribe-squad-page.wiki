@@ -1,4 +1,4 @@
-# Development lifecycle
+# Vind je weg
 
 🧩 [Opdracht](https://github.com/iBadr49/connect-your-tribe-squad-page/wiki/1.-Opdracht)
 
